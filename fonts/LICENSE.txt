@@ -1,0 +1,5 @@
+DM Sans and DM Serif Display are licensed under the SIL Open Font License, Version 1.1.
+DM Sans: Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+DM Serif Display: Copyright 2014 The DM Serif Display Project Authors (https://github.com/googlefonts/dm-fonts)
+Full licence text: https://openfontlicense.org
+Downloaded from Google Fonts (latin subset), 15 December 2026.
