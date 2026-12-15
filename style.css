@@ -121,3 +121,24 @@ section { scroll-margin-top: 70px; }
 /* no text-editing cursor: arrow pointer over text, hand on links, and no blinking caret (Georgie, 15 Dec 2026) */
 body { cursor: default; caret-color: transparent; }
 a, summary, .btn { cursor: pointer; }
+
+/* softer crisis box (Georgie, 15 Dec 2026): pale sky-blue tint, rounded, no thick side bar */
+.crisis { background: #e3eff9; border-left: none; border-radius: 16px; padding: 1.4rem 1.6rem; margin-top: 2rem; }
+.crisis p { margin: 0 0 .6rem; }
+.crisis strong { color: #13283b; }
+.crisis ul { list-style: none; padding-left: 0; margin: 0; }
+.crisis li { padding: .45rem 0; border-top: 1px solid rgba(36,80,121,.12); }
+.crisis li:first-child { border-top: none; }
+@media (max-width: 640px) { .crisis { padding: 1.15rem 1.2rem; } }
+
+/* alternate sections in the banner blue (Demo A, chosen by Georgie 15 Dec 2026) */
+section.alt { background: #9ec7ec; }
+section.alt h2, section.alt summary, section.alt a, section.alt strong { color: #13283b; }
+section.alt .note { color: #3d4650; }
+section.alt details, section.alt details:last-of-type { border-color: rgba(19,40,59,.18); }
+
+/* help list: one even column with small caramel dots */
+ul.cols { columns: 1; list-style: none; padding-left: 0; max-width: 640px; margin: 0 0 1.2rem; }
+ul.cols li { position: relative; padding: .5rem 0 .5rem 1.4rem; margin: 0; border-bottom: 1px solid var(--line); }
+ul.cols li:last-child { border-bottom: none; }
+ul.cols li::before { content: ""; position: absolute; left: .2rem; top: 1.15em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
