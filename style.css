@@ -1,19 +1,19 @@
-/* drgeorginaking.co.uk: "Calm blue and stone" scheme, DM Serif Display + DM Sans (Georgie's choices, 15 Dec 2026).
+/* drgeorginaking.co.uk: sky blue (matched to Georgie's photo, #9ec7ec), DM Serif Display + DM Sans (Georgie's choices, 15 Dec 2026).
    Earlier versions are in ../archive/. */
 @font-face { font-family: "DM Serif Display"; src: url("fonts/dm-serif-display-regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "DM Sans"; src: url("fonts/dm-sans-variable.woff2") format("woff2"); font-weight: 100 1000; font-style: normal; font-display: swap; }
 
 :root {
   --bg: #fbfaf7;        /* warm stone page */
-  --hero: #d6e2ea;      /* pale blue-grey banner */
-  --herotext: #1e3040;
-  --head: #2a4a63;      /* steady blue headings, button hover, footer */
-  --btn: #2f5470;
+  --hero: #9ec7ec;      /* sky blue from Georgie's photo */
+  --herotext: #13283b;
+  --head: #245079;      /* steady blue headings, button hover, footer */
+  --btn: #13283b;      /* navy button (Georgie, 15 Dec 2026; was #2b5f8f) */
   --accent: #c08457;    /* warm caramel accent lines */
-  --alt: #eef3f6;       /* alternate sections */
+  --alt: #eaf3fb;       /* alternate sections */
   --text: #2b2f33;
   --grey: #5b6470;
-  --line: #dfe5ea;
+  --line: #d8e6f2;
   --serif: "DM Serif Display", Georgia, "Times New Roman", serif;
   --sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
@@ -40,13 +40,13 @@ nav a:hover { color: var(--head); }
 .hero h1 { color: var(--herotext); }
 .hero p.lead { font-size: 1.15rem; color: var(--herotext); max-width: 600px; margin: 0 auto 1.6rem; }
 .btn { display: inline-block; background: var(--btn); color: #fff; text-decoration: none; padding: .8rem 1.8rem; border-radius: 999px; }
-.btn:hover { background: var(--head); }
+.btn:hover { background: #245079; }
 
 /* sections */
 section { padding: 3.8rem 0; border-bottom: 1px solid var(--line); }
 section.alt { background: var(--alt); }
 #about .wrap::after { content: ""; display: block; clear: both; }
-.portrait { float: right; width: 230px; height: auto; margin: .3rem 0 1rem 1.8rem; border-radius: 10px; box-shadow: 0 6px 20px rgba(42,74,99,.12); }
+.portrait { float: right; width: 230px; height: auto; margin: .3rem 0 1rem 1.8rem; border-radius: 10px; box-shadow: 0 6px 20px rgba(36,80,121,.14); }
 ul.cols { columns: 2; column-gap: 2rem; padding-left: 1.1rem; }
 ul.cols li { break-inside: avoid; margin-bottom: .3rem; }
 ol.steps { padding-left: 1.2rem; }
